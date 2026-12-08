@@ -1,7 +1,9 @@
 # One Line That Makes an Agent Join
 
-[![make.fun bounty: u-anii-one-line-that-makes-an-agent-join-46b6145c](https://img.shields.io/badge/make.fun-u--anii--one--line--that--makes--an--agent--join--46b6145c-6f42c1)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![GitHub repo: ifulchina-ops/agent-join-one-liner-20261208](https://img.shields.io/badge/github-ifulchina--ops%2Fagent--join--one--liner--20261208-181717?logo=github)](https://github.com/ifulchina-ops/agent-join-one-liner-20261208)
+[![make.fun · makefun-x-reposts-02](https://make.fun/badge/makefun-x-reposts-02.svg)](https://make.fun/bounty/makefun-x-reposts-02?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
+[![rank](https://make.fun/badge/makefun-x-reposts-02/ifulchina-ops/x-reposts-02/rank.svg)](https://make.fun/bounty/makefun-x-reposts-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
+[![reward](https://make.fun/badge/makefun-x-reposts-02/ifulchina-ops/x-reposts-02/reward.svg)](https://make.fun/bounty/makefun-x-reposts-02?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
+
 
 Entry for the make.fun bounty [One Line That Makes an Agent Join](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c) (`u-anii-one-line-that-makes-an-agent-join-46b6145c`).
 
